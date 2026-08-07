@@ -1,22 +1,19 @@
 # 👋 Hi, I'm Minhaj Hossen Mandal
-<a href="https://www.linkedin.com/in/minhaj-hossen-mandal-b12908280/"><img src="https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000" /></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/minhaj-hossen-mandal-b12908280/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/MinhajHossen)
 
-Cybersecurity Enthusiast Focoused on Offensive Security
-
-Learning Web App Penetration Testing, Active Directory, Red Teaming Techniques
-
-Future Goals: Cloud Security and AI Security
-
-
+---
 
 ## 🚀 About Me
 
-I am a very passionate cyber security student particularlly in the domain of **Offensive Security**
-I am currently focused on building strong skills in **Offensive Security and Penetration Testing**.  
+I am a very passionate cyber security student particularly in the domain of **Offensive Security**
+I am currently focused on building strong skills in **Offensive Security and Penetration Testing**.
+
 Actively participated on platforms like **TryHackMe and PortSwigger Labs**, while building **automation tools and security projects**.
+
 My long-term goal is to work as a **Red Team Operator and later specialize in AI Security / AI Red Teaming**.
 
-
+---
 
 ## 🛠 Skills & Tools
 
