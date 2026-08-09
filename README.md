@@ -6,49 +6,45 @@
 
 ## 🚀 About Me
 
-I am a very passionate cyber security student particularly in the domain of **Offensive Security**
-I am currently focused on building strong skills in **Offensive Security and Penetration Testing**.
+A tech enthusiast, passionate about **Cybersecurity and Ethical Hacking**. Building foundational knowledge as a **SOC Analyst** and **Penetration Testing** to bridge the gap between **Offensive Security** and **Defensive Security**.
 
-Actively participated on platforms like **TryHackMe and PortSwigger Labs**, while building **automation tools and security projects**.
+Currently focusing on **SOC** workflows and **Penetration Testing** process to understand the basics of attack flows and how defenders mitigate the attacks in an organization.
 
-My long-term goal is to work as a **Red Team Operator and later specialize in AI Security / AI Red Teaming**.
+Driven by an interest in **AI** and **Security Engineering** my goal is to develop **AI driven security solutions** for enterprise environments and build a career as a high impact **Ethical Hacker** and **Security Professional**.
 
 ---
 
 ## 🛠 Skills & Tools
 
-### 🔎 Recon & Enumeration
-- OSINT
-- Nmap
-- ffuf
-- Gobuster
-- Recon Automation Scripts
-
-### 🌐 Web Application Testing
-- Burp Suite
-- SQL Injection
-- NoSQL Injection
-- Authentication & Access Control Testing
-
-### 🖥 Network & Infrastructure
-- Nmap
-- Active Directory
-
-### ⚔️ Offensive Security Tools
-- Metasploit
-- Nmap
-- Hydra
-- John the Ripper
-- Netcat
-
 ### 💻 Programming & Scripting
 - Bash
 - Python
-- Basic automation scripting
 
-
+---
 
 ## 📂 Featured Projects
 
 ### 🔎 ReconAutomator
-Link - 
+Automates the reconnaissance phase of penetration testing.
+
+Features:
+- Subdomain discovery
+- Live host detection
+- Nmap scanning
+- Organized output structure
+
+Tech: Bash | Subfinder | Httpx | Nmap
+
+---
+
+### 🌐 Learning Notes
+Collection of structured notes and examples for:
+
+- SQL Injection
+- NoSQL Injection
+- Authentication vulnerabilities
+- OAuth vulnerabilities
+
+---
+
+🏫 *Always learning. And Hack Ethically.*
