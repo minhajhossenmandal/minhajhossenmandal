@@ -26,7 +26,7 @@ Driven by an interest in **AI** and **Security Engineering** my goal is to devel
 ### ⚔️ Offensive Skills
 | Domain | Technologies | Associated Projects |
 | :--- | :--- | :--- |
-| **Reconnaissance** | `OISNT` | |
+| **Reconnaissance** | `OSINT` | |
 | **Web App Assessment** | `Burp Suite` | |
 | **Exploitation and Post-Exploitation/Privilege Escalation** | | |
 | **Active Directory** | | |
@@ -34,7 +34,7 @@ Driven by an interest in **AI** and **Security Engineering** my goal is to devel
 | **Scripting And Automation** | | |
 | **AI And Security** | `Python` `Python Libraries` | |
 
-### 🛡️ Deffensive Skills
+### 🛡️ Defensive Skills
 | Domain | Technologies | Associated Projects |
 | :--- | :--- | :--- |
 | **Alert Triage & Incident Handling** | | |
