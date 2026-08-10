@@ -14,11 +14,34 @@ Driven by an interest in **AI** and **Security Engineering** my goal is to devel
 
 ---
 
-## 🛠 Skills & Tools
+## ⚙️ Tech and Skills
 
-### 💻 Programming & Scripting
-- Bash
-- Python
+### 🏗️ Foundation
+| Domain | Technologies | Associated Projects |
+| :--- | :--- | :--- |
+| **Languages** | `Python` `Bash`  | |
+| **Operating Systems** | `Linux` `Windows` | |
+| **Vulnerability Knowledge** | | |
+
+### ⚔️ Offensive Skills
+| Domain | Technologies | Associated Projects |
+| :--- | :--- | :--- |
+| **Reconnaissance** | `OISNT` | |
+| **Web App Assessment** | `Burp Suite` | |
+| **Exploitation and Post-Exploitation/Privilege Escalation** | | |
+| **Active Directory** | | |
+| **Methodologies And Reporting** | | |
+| **Scripting And Automation** | | |
+| **AI And Security** | `Python` `Python Libraries` | |
+
+### 🛡️ Deffensive Skills
+| Domain | Technologies | Associated Projects |
+| :--- | :--- | :--- |
+| **Alert Triage & Incident Handling** | | |
+| **Network & Web Traffic Forensics** | | |
+| **OS Monitoring & Host-Based Detection** | | |
+| **Specialized Email & Threat Analysis** | | |
+| **Defensive Tools** | | |
 
 ---
 
@@ -35,9 +58,11 @@ Features:
 
 Tech: Bash | Subfinder | Httpx | Nmap
 
+### 📜 Scripts
+
 ---
 
-### 🌐 Learning Notes
+## 🌐 Learning Notes
 Collection of structured notes and examples for:
 
 - SQL Injection
@@ -45,6 +70,23 @@ Collection of structured notes and examples for:
 - Authentication vulnerabilities
 - OAuth vulnerabilities
 
+## 📚 Learning Platforms
+
+- TryHackMe
+- PortSwigger Web Security Academy
+- Hands-on lab environments
+
 ---
+
+## 📦 Resources
+
+## 📝 Recommendation
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=minhajhossenmandal&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=minhajhossenmandal&layout=compact&theme=tokyonight" alt="Top Languages" width="48%" />
+</p>
 
 🏫 *Always learning. And Hack Ethically.*
