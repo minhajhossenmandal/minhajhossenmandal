@@ -62,13 +62,12 @@ Tech: Bash | Subfinder | Httpx | Nmap
 
 ---
 
-## 🌐 Learning Notes
+<!-- ## 🌐 Learning Notes
 Collection of structured notes and examples for:
 
 - SQL Injection
-- NoSQL Injection
 - Authentication vulnerabilities
-- OAuth vulnerabilities
+- OAuth vulnerabilities -->
 
 ## 📚 Learning Platforms
 
