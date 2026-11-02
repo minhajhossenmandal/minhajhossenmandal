@@ -47,6 +47,10 @@ Driven by an interest in **AI** and **Security Engineering** my goal is to devel
 
 ## 📂 Featured Projects
 
+### 🔬 Red & Blue Team Homelab
+Take your skill to next level through practicing on virtual lab
+- For Red Team and Blue Team
+
 ### 🔎 ReconAutomator
 Automates the reconnaissance phase of penetration testing.
 
