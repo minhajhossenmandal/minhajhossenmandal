@@ -41,7 +41,7 @@ Driven by an interest in **AI** and **Security Engineering** my goal is to devel
 | **Network & Web Traffic Forensics** | | |
 | **OS Monitoring & Host-Based Detection** | | |
 | **Specialized Email & Threat Analysis** | | |
-| **Defensive Tools** | | |
+| **Defensive Tools** | `Splunk Enterprise` `Microsoft Defender for Endpoint` | |
 
 ---
 
