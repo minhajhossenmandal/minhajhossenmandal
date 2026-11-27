@@ -31,8 +31,7 @@ Driven by an interest in **AI** and **Security Engineering** my goal is to devel
 | **Exploitation and Post-Exploitation/Privilege Escalation** | | |
 | **Active Directory** | | |
 | **Methodologies And Reporting** | | |
-| **Scripting And Automation** | | |
-| **AI And Security** | `Python` `Python Libraries` | |
+| **Scripting** | | |
 
 ### 🛡️ Defensive Skills
 | Domain | Technologies | Associated Projects |
@@ -40,7 +39,7 @@ Driven by an interest in **AI** and **Security Engineering** my goal is to devel
 | **Alert Triage & Incident Handling** | | |
 | **Network & Web Traffic Forensics** | | |
 | **OS Monitoring & Host-Based Detection** | | |
-| **Specialized Email & Threat Analysis** | | |
+| **Phishing & Threat Analysis** | | |
 | **DFIR** | | |
 | **Defensive Tools** | `Splunk Enterprise` `Microsoft Defender for Endpoint` | |
 
