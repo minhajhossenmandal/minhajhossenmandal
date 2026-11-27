@@ -21,7 +21,7 @@ Driven by an interest in **AI** and **Security Engineering** my goal is to devel
 | :--- | :--- | :--- |
 | **Languages** | `Python` `Bash`  | |
 | **Operating Systems** | `Linux` `Windows` | |
-| **Vulnerability Knowledge** | | |
+| **Computer Networks** | `OSI Model` `TCP/IP Model` `IP Address and Subnets` `Networking Protocol`| |
 
 ### ⚔️ Offensive Skills
 | Domain | Technologies | Associated Projects |
@@ -41,6 +41,7 @@ Driven by an interest in **AI** and **Security Engineering** my goal is to devel
 | **Network & Web Traffic Forensics** | | |
 | **OS Monitoring & Host-Based Detection** | | |
 | **Specialized Email & Threat Analysis** | | |
+| **DFIR** | | |
 | **Defensive Tools** | `Splunk Enterprise` `Microsoft Defender for Endpoint` | |
 
 ---
@@ -51,16 +52,15 @@ Driven by an interest in **AI** and **Security Engineering** my goal is to devel
 Take your skill to next level through practicing on virtual lab
 - For Red Team and Blue Team
 
-### 🔎 ReconAutomator
-Automates the reconnaissance phase of penetration testing.
+### 🔎 AI Based Network Intrusion Detection System
+Network intrusion detection with the help of AI
 
 Features:
-- Subdomain discovery
-- Live host detection
-- Nmap scanning
-- Organized output structure
+- Intrusion Detection
+- SOC Dashboard
+- Splunk Ingestion
 
-Tech: Bash | Subfinder | Httpx | Nmap
+Tech: Python | Python Libraries | Machine Learning
 
 ### 📜 Scripts
 
