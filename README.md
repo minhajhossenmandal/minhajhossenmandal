@@ -10,42 +10,39 @@ A tech enthusiast, passionate about **Cybersecurity and Ethical Hacking**. Build
 
 Currently focusing on **SOC** workflows and **Penetration Testing** process to understand the basics of attack flows and how defenders mitigate the attacks in an organization.
 
-Driven by an interest in **AI** and **Security Engineering** my goal is to develop **AI driven security solutions** for enterprise environments and build a career as a high impact **Ethical Hacker** and **Security Professional**.
-
 ---
 
 ## ⚙️ Tech and Skills
 
 ### 🏗️ Foundation
-| Domain | Technologies | Associated Projects |
-| :--- | :--- | :--- |
-| **Languages** | `Python` `Bash`  | |
-| **Operating Systems** | `Linux` `Windows` | |
-| **Computer Networks** | `OSI Model` `TCP/IP Model` `IP Address and Subnets` `Networking Protocol`| |
+| Domain | Skills |
+| :--- | :--- |
+| **Languages** | `Python` `Bash`  |
+| **Operating Systems** | `Linux` `Windows` |
+| **Computer Networks** | `OSI Model` `TCP/IP Model` `IP Address and Subnets` `Networking Protocol`|
 
 ### ⚔️ Offensive Skills
-| Domain | Technologies | Associated Projects |
-| :--- | :--- | :--- |
-| **Reconnaissance** | `OSINT` | |
-| **Web App Assessment** | `Burp Suite` | |
-| **Exploitation and Post-Exploitation/Privilege Escalation** | | |
-| **Active Directory** | | |
-| **Methodologies And Reporting** | | |
-| **Scripting** | | |
+| Domain | Skills |
+| :--- | :--- |
+| **Reconnaissance** | `OSINT` `Active & Passive Reconnaissance` |
+| **Web App Assessment** | `Burp Suite` |
+| **Exploitation and Post-Exploitation/Privilege Escalation** | `Metasploit` `Exploitation` `Linux Privilege Escalation` `Windows Privilege Escalation` |
+| **Methodologies And Reporting** | `Report Writing` |
+| **Scripting** | `Python` |
 
 ### 🛡️ Defensive Skills
-| Domain | Technologies | Associated Projects |
-| :--- | :--- | :--- |
-| **Alert Triage & Incident Handling** | | |
-| **Network & Web Traffic Forensics** | | |
-| **OS Monitoring & Host-Based Detection** | | |
-| **Phishing & Threat Analysis** | | |
-| **DFIR** | | |
-| **Defensive Tools** | `Splunk Enterprise` `Microsoft Defender for Endpoint` | |
+| Domain | Skills |
+| :--- | :--- |
+| **Alert Triage & Incident Handling** | `SOC Internals` |
+| **Network & Web Traffic Forensics** | `Wireshark` `Network Traffic Monitoring & Analysis` `Web Security Monitoring` |
+| **OS Monitoring & Host-Based Detection** | `Windows & Linux Monitoring` `Log Analysis` `Sysmon` `Windows Event Viewer` |
+| **Phishing & Threat Analysis** | `Phishing Email Analysis` `CTI` `MITRE` |
+| **Digital Forensics** | `Metadata Analysis` `Hex & Magic Bytes` `Disk Image Analysis` `Steganalysis` `Git & Version Control` |
+| **Defensive Tools** | `Splunk Enterprise` |
 
 ---
 
-## 📂 Featured Projects
+<!--## 📂 Featured Projects
 
 ### 🔬 Red & Blue Team Homelab
 Take your skill to next level through practicing on virtual lab
@@ -61,7 +58,7 @@ Features:
 
 Tech: Python | Python Libraries | Machine Learning
 
-### 📜 Scripts
+### 📜 Scripts-->
 
 ---
 
@@ -82,13 +79,10 @@ Collection of structured notes and examples for:
 
 ## 📦 Resources
 
-## 📝 Recommendation
-
 ## 📈 GitHub Stats
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=minhajhossenmandal&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=minhajhossenmandal&layout=compact&theme=tokyonight" alt="Top Languages" width="48%" />
 </p>
 
 🏫 *Always learning. And Hack Ethically.*
