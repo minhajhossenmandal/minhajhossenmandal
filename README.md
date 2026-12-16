@@ -25,7 +25,7 @@ Currently focusing on **SOC** workflows and **Penetration Testing** process to u
 | Domain | Skills |
 | :--- | :--- |
 | **Reconnaissance** | `OSINT` `Active & Passive Reconnaissance` |
-| **Web App Assessment** | `Burp Suite` |
+| **Web App Assessment** | `Burp Suite` `OWASP Top 10` |
 | **Exploitation and Post-Exploitation/Privilege Escalation** | `Metasploit` `Exploitation` `Linux Privilege Escalation` `Windows Privilege Escalation` |
 | **Methodologies And Reporting** | `Report Writing` |
 | **Scripting** | `Python` |
