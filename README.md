@@ -17,7 +17,7 @@ Currently focusing on **SOC** workflows and **Penetration Testing** process to u
 ### 🏗️ Foundation
 | Domain | Skills |
 | :--- | :--- |
-| **Languages** | `Python` `Bash`  |
+| **Languages** | `Python` |
 | **Operating Systems** | `Linux` `Windows` |
 | **Computer Networks** | `OSI Model` `TCP/IP Model` `IP Address and Subnets` `Networking Protocol`|
 
